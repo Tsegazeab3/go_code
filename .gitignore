@@ -1,0 +1,17 @@
+# Binaries
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+*.out
+
+# Go test cache
+*.test
+*.prof
+# Logs
+*.log
